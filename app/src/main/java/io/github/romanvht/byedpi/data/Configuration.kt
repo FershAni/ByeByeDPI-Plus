@@ -1,0 +1,17 @@
+package io.github.romanvht.byedpi.data
+
+data class Configuration(
+    val args: List<String>,
+    val host: String,
+    val port: Int,
+    val dns: String = "",
+    val ipv6: Boolean = false,
+    val appListType: String = "disable",
+    val apps: List<String> = emptyList(),
+    val dohEnabled: Boolean = false,
+    val dohProvider: String = "cloudflare",
+    val dohCustomUrl: String = "",
+    val dohAiSplit: Boolean = true,
+    val dohAiCustomDns: String = "",
+    val bypassRuApps: Boolean = true,
+)

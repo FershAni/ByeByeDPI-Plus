@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="languages">
+        <item name="system">Автоматически</item>
+        <item name="ru">Русский</item>
+        <item name="en">English</item>
+        <item name="tr">Türkçe</item>
+        <item name="kk">Қазақша</item>
+        <item name="vi">Tiếng Việt</item>
+    </array>
+    <array name="languages_entries">
+        <item name="system">system</item>
+        <item name="ru">ru</item>
+        <item name="en">en</item>
+        <item name="tr">tr</item>
+        <item name="kk">kk</item>
+        <item name="vi">vi</item>
+    </array>
+
+    <array name="themes">
+        <item name="system">Системная</item>
+        <item name="light">Светлая</item>
+        <item name="dark">Темная</item>
+    </array>
+    <array name="themes_entries">
+        <item name="system">system</item>
+        <item name="light">light</item>
+        <item name="dark">dark</item>
+    </array>
+
+    <array name="byedpi_modes">
+        <item name="vpn">VPN</item>
+        <item name="proxy">Proxy</item>
+    </array>
+    <array name="byedpi_modes_entries">
+        <item name="vpn">vpn</item>
+        <item name="proxy">proxy</item>
+    </array>
+
+    <array name="byedpi_desync_methods">
+        <item name="none">None</item>
+        <item name="split">Split</item>
+        <item name="disorder">Disorder</item>
+        <item name="fake">Fake</item>
+        <item name="oob">Out-of-band</item>
+        <item name="oob">Disordered out-of-band</item>
+    </array>
+    <array name="byedpi_desync_methods_entries">
+        <item name="none">none</item>
+        <item name="split">split</item>
+        <item name="disorder">disorder</item>
+        <item name="fake">fake</item>
+        <item name="oob">oob</item>
+        <item name="oob">disoob</item>
+    </array>
+
+    <array name="byedpi_hosts_modes">
+        <item name="disable">Нет</item>
+        <item name="blacklist">Черный список</item>
+        <item name="whitelist">Белый список</item>
+    </array>
+    <array name="byedpi_hosts_modes_entries">
+        <item name="disable">disable</item>
+        <item name="blacklist">blacklist</item>
+        <item name="whitelist">whitelist</item>
+    </array>
+
+    <array name="applist_types">
+        <item name="disable">Нет</item>
+        <item name="blacklist">Черный список</item>
+        <item name="whitelist">Белый список</item>
+    </array>
+    <array name="applist_types_entries">
+        <item name="disable">disable</item>
+        <item name="blacklist">blacklist</item>
+        <item name="whitelist">whitelist</item>
+    </array>
+
+    <array name="doh_providers">
+        <item name="cloudflare">Cloudflare (1.1.1.1)</item>
+        <item name="google">Google (8.8.8.8)</item>
+        <item name="quad9">Quad9 (9.9.9.9)</item>
+        <item name="adguard">AdGuard (94.140.14.14)</item>
+        <item name="custom">Свой URL (HTTPS)</item>
+    </array>
+    <array name="doh_providers_entries">
+        <item name="cloudflare">cloudflare</item>
+        <item name="google">google</item>
+        <item name="quad9">quad9</item>
+        <item name="adguard">adguard</item>
+        <item name="custom">custom</item>
+    </array>
+</resources>

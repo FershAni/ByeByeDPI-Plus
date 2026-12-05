@@ -1,0 +1,48 @@
+name: Bug Report / Сообщение об ошибке
+description: File a bug report / Сообщить об ошибке в ByeByeDPI+
+labels: [ bug ]
+assignees: FershAni
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Вопросы по подбору стратегий и настройке провайдеров обсуждаем в [Telegram-группе ByeByeDPI+](https://t.me/byebyedpi_plus). Этот шаблон — для багов и вылетов приложения.
+  - type: textarea
+    id: bug
+    attributes:
+      label: Describe the bug / Описание ошибки
+      description: Краткое и понятное описание проблемы
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: To Reproduce / Как воспроизвести
+      value: |
+        1. Открыть ByeByeDPI+
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / Окружение
+      value: |
+        - Устройство:
+        - Версия Android:
+        - Версия ByeByeDPI+:
+        - Провайдер (Wi-Fi / мобильная сеть):
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Логи
+      description: Приложите файл из меню ⋮ → «Сохранить логи»
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before you submit / Перед отправкой
+      options:
+        - label: Я проверил(а), что похожей задачи ещё нет в Issues
+          required: true

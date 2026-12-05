@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="appBg" format="color" />
+    <attr name="appCardBg" format="color" />
+    <attr name="appCardTonalBg" format="color" />
+    <attr name="appCardStroke" format="color" />
+    <attr name="appSurfaceElevated" format="color" />
+    <attr name="appIconContainerBg" format="color" />
+    <attr name="appIconContainerTint" format="color" />
+    <attr name="appTextPrimary" format="color" />
+    <attr name="appTextSecondary" format="color" />
+    <attr name="appAccentGreen" format="color" />
+    <attr name="appAccentGreenSoft" format="color" />
+    <attr name="appAccentGreenRing" format="color" />
+    <attr name="appAccentAmber" format="color" />
+    <attr name="appAccentAmberSoft" format="color" />
+    <attr name="appAccentTg" format="color" />
+    <attr name="appAccentTgSoft" format="color" />
+</resources>

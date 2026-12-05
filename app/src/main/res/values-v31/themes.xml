@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ByeDPI" parent="Theme.Material3.DynamicColors.DayNight.NoActionBar">
+        <item name="android:navigationBarColor">?attr/colorSurfaceContainerLow</item>
+        <item name="android:statusBarColor">?attr/colorSurfaceContainerLow</item>
+        <item name="android:windowBackground">?attr/colorSurfaceContainerLow</item>
+
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <item name="colorControlActivated">?attr/colorPrimary</item>
+        <item name="colorControlHighlight">?attr/colorSecondaryContainer</item>
+
+        <item name="appBg">?attr/colorSurfaceContainerLow</item>
+        <item name="appCardBg">?attr/colorSurfaceContainerLowest</item>
+        <item name="appCardTonalBg">?attr/colorSurfaceContainer</item>
+        <item name="appCardStroke">?attr/colorOutlineVariant</item>
+        <item name="appSurfaceElevated">?attr/colorSurfaceContainerHigh</item>
+        <item name="appIconContainerBg">?attr/colorPrimaryContainer</item>
+        <item name="appIconContainerTint">?attr/colorOnPrimaryContainer</item>
+        <item name="appTextPrimary">?attr/colorOnSurface</item>
+        <item name="appTextSecondary">?attr/colorOnSurfaceVariant</item>
+        <item name="appAccentGreen">@color/m3_light_green</item>
+        <item name="appAccentGreenSoft">@color/m3_light_green_soft</item>
+        <item name="appAccentGreenRing">@color/m3_light_green_ring</item>
+        <item name="appAccentAmber">@color/m3_light_amber</item>
+        <item name="appAccentAmberSoft">@color/m3_light_amber_soft</item>
+        <item name="appAccentTg">@color/m3_light_tg</item>
+        <item name="appAccentTgSoft">@color/m3_light_tg_soft</item>
+
+        <item name="alertDialogTheme">@style/CustomAlertDialog</item>
+
+        <item name="android:textAppearanceListItem">@style/TextPrimary</item>
+        <item name="android:textAppearanceListItemSecondary">@style/TextSummary</item>
+        <item name="android:textAppearanceListItemSmall">@style/TextSummary</item>
+
+        <item name="switchPreferenceStyle">@style/App.Preference.SwitchPreference</item>
+        <item name="materialCardViewStyle">@style/SmallShadowCard</item>
+    </style>
+
+    <style name="AppToolbar" parent="Widget.Material3.Toolbar.Surface">
+        <item name="android:background">?attr/appBg</item>
+    </style>
+
+    <style name="SmallShadowCard" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">?attr/appCardBg</item>
+        <item name="strokeColor">?attr/appCardStroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="CircleButton" parent="Widget.Material3.Button.Icon">
+        <item name="cornerRadius">60dp</item>
+        <item name="android:textSize">0sp</item>
+    </style>
+
+    <style name="App.Preference.SwitchPreference" parent="Preference.SwitchPreference.Material">
+        <item name="android:widgetLayout">@layout/material_switch</item>
+    </style>
+
+    <style name="CustomAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:windowBackground">@drawable/material_alert</item>
+        <item name="android:textColorPrimary">?attr/colorOnSurface</item>
+        <item name="android:textColorSecondary">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="TextPrimary" parent="TextAppearance.AppCompat.Title">
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="TextSummary" parent="TextAppearance.AppCompat.Subhead">
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="PillCard">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

@@ -1,0 +1,63 @@
+<resources>
+    <style name="Theme.ByeDPI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#3F60D5</item>
+        <item name="colorPrimaryVariant">#2F4BB0</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#3F60D5</item>
+        <item name="colorSecondaryVariant">#2F4BB0</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="android:statusBarColor">@color/m3_light_bg</item>
+        <item name="android:windowBackground">@color/m3_light_bg</item>
+
+        <item name="colorSurface">@color/m3_light_card</item>
+        <item name="colorOnSurface">@color/m3_light_text_primary</item>
+
+        <item name="appBg">@color/m3_light_bg</item>
+        <item name="appCardBg">@color/m3_light_card</item>
+        <item name="appCardTonalBg">@color/m3_light_card_tonal</item>
+        <item name="appCardStroke">@color/m3_light_stroke</item>
+        <item name="appSurfaceElevated">@color/m3_light_elevated</item>
+        <item name="appIconContainerBg">@color/m3_light_icon_bg</item>
+        <item name="appIconContainerTint">@color/m3_light_icon_tint</item>
+        <item name="appTextPrimary">@color/m3_light_text_primary</item>
+        <item name="appTextSecondary">@color/m3_light_text_secondary</item>
+        <item name="appAccentGreen">@color/m3_light_green</item>
+        <item name="appAccentGreenSoft">@color/m3_light_green_soft</item>
+        <item name="appAccentGreenRing">@color/m3_light_green_ring</item>
+        <item name="appAccentAmber">@color/m3_light_amber</item>
+        <item name="appAccentAmberSoft">@color/m3_light_amber_soft</item>
+        <item name="appAccentTg">@color/m3_light_tg</item>
+        <item name="appAccentTgSoft">@color/m3_light_tg_soft</item>
+
+        <item name="materialCardViewStyle">@style/SmallShadowCard</item>
+    </style>
+
+    <style name="AppToolbar" parent="Widget.MaterialComponents.Toolbar.Surface">
+        <item name="android:background">@color/m3_light_bg</item>
+    </style>
+
+    <style name="SmallShadowCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">?attr/appCardBg</item>
+        <item name="strokeColor">?attr/appCardStroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="CircleButton" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">60dp</item>
+        <item name="android:textSize">0sp</item>
+        <item name="backgroundTint">?attr/colorPrimary</item>
+        <item name="iconTint">?attr/colorOnPrimary</item>
+    </style>
+
+    <style name="CustomAlertDialog" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <!-- -->
+    </style>
+
+    <style name="PillCard">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

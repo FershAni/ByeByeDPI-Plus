@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:key="tg_ws_settings">
+
+    <androidx.preference.PreferenceCategory
+        android:key="tg_ws_cat_main"
+        android:title="@string/tg_ws_cat_main"
+        app:iconSpaceReserved="false">
+
+        <SwitchPreference
+            android:key="tg_ws_autostart"
+            android:icon="@drawable/ic_power"
+            android:title="@string/tg_ws_autostart_title"
+            android:summary="@string/tg_ws_autostart_summary"
+            android:defaultValue="false" />
+
+        <SwitchPreference
+            android:key="tg_ws_cf_enabled"
+            android:icon="@drawable/ic_network"
+            android:title="@string/tg_ws_cf_title"
+            android:summary="@string/tg_ws_cf_summary"
+            android:defaultValue="true" />
+
+        <SwitchPreference
+            android:key="tg_ws_disable_secure"
+            android:icon="@drawable/ic_http"
+            android:title="@string/tg_ws_http80_title"
+            android:summary="@string/tg_ws_http80_summary"
+            android:defaultValue="true" />
+
+    </androidx.preference.PreferenceCategory>
+
+    <androidx.preference.PreferenceCategory
+        android:key="tg_ws_cat_advanced"
+        android:title="@string/tg_ws_cat_advanced"
+        app:iconSpaceReserved="false">
+
+        <EditTextPreference
+            android:key="tg_ws_pool_size"
+            android:icon="@drawable/ic_speed"
+            android:title="@string/tg_ws_pool_title"
+            android:defaultValue="4"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            android:key="tg_ws_buffer_kb"
+            android:icon="@drawable/ic_tune"
+            android:title="@string/tg_ws_buffer_title"
+            android:defaultValue="256"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            android:key="tg_ws_cf_domain"
+            android:icon="@drawable/ic_dns"
+            android:title="@string/tg_ws_cf_domain_title"
+            android:defaultValue="" />
+
+        <EditTextPreference
+            android:key="tg_ws_cf_worker_domains"
+            android:icon="@drawable/ic_dns"
+            android:title="@string/tg_ws_cf_worker_title"
+            android:defaultValue="" />
+
+        <EditTextPreference
+            android:key="tg_ws_faketls_domain"
+            android:icon="@drawable/ic_vpn_key"
+            android:title="@string/tg_ws_faketls_title"
+            android:defaultValue="" />
+
+        <Preference
+            android:key="tg_ws_secret_action"
+            android:icon="@drawable/ic_vpn_key"
+            android:title="@string/tg_ws_secret_title" />
+
+        <SwitchPreference
+            android:key="tg_ws_verbose"
+            android:icon="@drawable/ic_description"
+            android:title="@string/tg_ws_verbose_title"
+            android:summary="@string/tg_ws_verbose_summary"
+            android:defaultValue="false" />
+
+    </androidx.preference.PreferenceCategory>
+
+</PreferenceScreen>

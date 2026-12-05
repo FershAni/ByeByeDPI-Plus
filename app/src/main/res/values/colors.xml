@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_color">#0B4680</color>
+    <color name="green_active">#22C55E</color>
+
+    <!-- Light palette (API 21-30 fallback & status accents) -->
+    <color name="m3_light_bg">#F3F5FA</color>
+    <color name="m3_light_card">#FFFFFF</color>
+    <color name="m3_light_card_tonal">#EAEFF8</color>
+    <color name="m3_light_stroke">#1A151923</color>
+    <color name="m3_light_elevated">#E9EEF8</color>
+    <color name="m3_light_icon_bg">#1F3F60D5</color>
+    <color name="m3_light_icon_tint">#3F60D5</color>
+    <color name="m3_light_text_primary">#151923</color>
+    <color name="m3_light_text_secondary">#5A6375</color>
+    <color name="m3_light_green">#16A34A</color>
+    <color name="m3_light_green_soft">#1F16A34A</color>
+    <color name="m3_light_green_ring">#3316A34A</color>
+    <color name="m3_light_amber">#D97706</color>
+    <color name="m3_light_amber_soft">#22D97706</color>
+    <color name="m3_light_tg">#0284C7</color>
+    <color name="m3_light_tg_soft">#1F0284C7</color>
+
+    <!-- Dark palette (API 21-30 fallback & status accents) -->
+    <color name="m3_dark_bg">#111318</color>
+    <color name="m3_dark_card">#191C24</color>
+    <color name="m3_dark_card_tonal">#1F2430</color>
+    <color name="m3_dark_stroke">#16FFFFFF</color>
+    <color name="m3_dark_elevated">#222631</color>
+    <color name="m3_dark_icon_bg">#297C9AFF</color>
+    <color name="m3_dark_icon_tint">#8BA6FF</color>
+    <color name="m3_dark_text_primary">#EEF0F6</color>
+    <color name="m3_dark_text_secondary">#9BA3B5</color>
+    <color name="m3_dark_green">#22C55E</color>
+    <color name="m3_dark_green_soft">#2922C55E</color>
+    <color name="m3_dark_green_ring">#3D22C55E</color>
+    <color name="m3_dark_amber">#F59E0B</color>
+    <color name="m3_dark_amber_soft">#29F59E0B</color>
+    <color name="m3_dark_tg">#38BDF8</color>
+    <color name="m3_dark_tg_soft">#2938BDF8</color>
+</resources>

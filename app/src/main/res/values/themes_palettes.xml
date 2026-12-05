@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light palette overlays (applied after base Theme.ByeDPI) -->
+
+    <style name="ThemeOverlay.ByeDPI.Palette.Indigo" parent="">
+        <item name="colorPrimary">#3F60D5</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#E6ECFF</item>
+        <item name="colorOnPrimaryContainer">#2A45A6</item>
+        <item name="colorSecondary">#3F60D5</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#E6ECFF</item>
+        <item name="colorControlActivated">#3F60D5</item>
+        <item name="appBg">#F5F6FA</item>
+        <item name="appCardBg">#FFFFFF</item>
+        <item name="appCardTonalBg">#EDF0FA</item>
+        <item name="appCardStroke">#E2E6F0</item>
+        <item name="appSurfaceElevated">#EAEFF8</item>
+        <item name="appIconContainerBg">#E6ECFF</item>
+        <item name="appIconContainerTint">#2A45A6</item>
+        <item name="appTextPrimary">#111827</item>
+        <item name="appTextSecondary">#5B6478</item>
+        <item name="android:windowBackground">#F5F6FA</item>
+        <item name="android:statusBarColor">#F5F6FA</item>
+        <item name="android:navigationBarColor">#F5F6FA</item>
+    </style>
+
+    <style name="ThemeOverlay.ByeDPI.Palette.Emerald" parent="">
+        <item name="colorPrimary">#0E7C5B</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#DCF5EC</item>
+        <item name="colorOnPrimaryContainer">#08523C</item>
+        <item name="colorSecondary">#0E7C5B</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#DCF5EC</item>
+        <item name="colorControlActivated">#0E7C5B</item>
+        <item name="appBg">#F3F8F6</item>
+        <item name="appCardBg">#FFFFFF</item>
+        <item name="appCardTonalBg">#E8F4EF</item>
+        <item name="appCardStroke">#DCEAE4</item>
+        <item name="appSurfaceElevated">#E6F1EC</item>
+        <item name="appIconContainerBg">#DCF5EC</item>
+        <item name="appIconContainerTint">#08523C</item>
+        <item name="appTextPrimary">#10201B</item>
+        <item name="appTextSecondary">#52665F</item>
+        <item name="android:windowBackground">#F3F8F6</item>
+        <item name="android:statusBarColor">#F3F8F6</item>
+        <item name="android:navigationBarColor">#F3F8F6</item>
+    </style>
+
+    <style name="ThemeOverlay.ByeDPI.Palette.Azure" parent="">
+        <item name="colorPrimary">#0284C7</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#DFF2FE</item>
+        <item name="colorOnPrimaryContainer">#075985</item>
+        <item name="colorSecondary">#0284C7</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#DFF2FE</item>
+        <item name="colorControlActivated">#0284C7</item>
+        <item name="appBg">#F4F8FB</item>
+        <item name="appCardBg">#FFFFFF</item>
+        <item name="appCardTonalBg">#EAF4FA</item>
+        <item name="appCardStroke">#DCE7F0</item>
+        <item name="appSurfaceElevated">#E7F1F8</item>
+        <item name="appIconContainerBg">#DFF2FE</item>
+        <item name="appIconContainerTint">#075985</item>
+        <item name="appTextPrimary">#0F1E2B</item>
+        <item name="appTextSecondary">#54687A</item>
+        <item name="android:windowBackground">#F4F8FB</item>
+        <item name="android:statusBarColor">#F4F8FB</item>
+        <item name="android:navigationBarColor">#F4F8FB</item>
+    </style>
+
+    <style name="ThemeOverlay.ByeDPI.Palette.Amber" parent="">
+        <item name="colorPrimary">#B45309</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FEF0D7</item>
+        <item name="colorOnPrimaryContainer">#78350F</item>
+        <item name="colorSecondary">#B45309</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FEF0D7</item>
+        <item name="colorControlActivated">#B45309</item>
+        <item name="appBg">#FAF7F2</item>
+        <item name="appCardBg">#FFFFFF</item>
+        <item name="appCardTonalBg">#F6EFE4</item>
+        <item name="appCardStroke">#ECE3D5</item>
+        <item name="appSurfaceElevated">#F3ECE0</item>
+        <item name="appIconContainerBg">#FEF0D7</item>
+        <item name="appIconContainerTint">#78350F</item>
+        <item name="appTextPrimary">#231A10</item>
+        <item name="appTextSecondary">#6E6050</item>
+        <item name="android:windowBackground">#FAF7F2</item>
+        <item name="android:statusBarColor">#FAF7F2</item>
+        <item name="android:navigationBarColor">#FAF7F2</item>
+    </style>
+
+    <style name="ThemeOverlay.ByeDPI.Palette.Ruby" parent="">
+        <item name="colorPrimary">#BE185D</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FCE4EE</item>
+        <item name="colorOnPrimaryContainer">#831843</item>
+        <item name="colorSecondary">#BE185D</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FCE4EE</item>
+        <item name="colorControlActivated">#BE185D</item>
+        <item name="appBg">#FBF5F7</item>
+        <item name="appCardBg">#FFFFFF</item>
+        <item name="appCardTonalBg">#F7EAF0</item>
+        <item name="appCardStroke">#EFE0E7</item>
+        <item name="appSurfaceElevated">#F4E8EE</item>
+        <item name="appIconContainerBg">#FCE4EE</item>
+        <item name="appIconContainerTint">#831843</item>
+        <item name="appTextPrimary">#24121B</item>
+        <item name="appTextSecondary">#6F5662</item>
+        <item name="android:windowBackground">#FBF5F7</item>
+        <item name="android:statusBarColor">#FBF5F7</item>
+        <item name="android:navigationBarColor">#FBF5F7</item>
+    </style>
+
+    <style name="ThemeOverlay.ByeDPI.Palette.Violet" parent="">
+        <item name="colorPrimary">#6D28D9</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#EDE6FE</item>
+        <item name="colorOnPrimaryContainer">#4C1D95</item>
+        <item name="colorSecondary">#6D28D9</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#EDE6FE</item>
+        <item name="colorControlActivated">#6D28D9</item>
+        <item name="appBg">#F7F5FB</item>
+        <item name="appCardBg">#FFFFFF</item>
+        <item name="appCardTonalBg">#F0ECFA</item>
+        <item name="appCardStroke">#E6E0F2</item>
+        <item name="appSurfaceElevated">#ECE8F6</item>
+        <item name="appIconContainerBg">#EDE6FE</item>
+        <item name="appIconContainerTint">#4C1D95</item>
+        <item name="appTextPrimary">#1A1328</item>
+        <item name="appTextSecondary">#615875</item>
+        <item name="android:windowBackground">#F7F5FB</item>
+        <item name="android:statusBarColor">#F7F5FB</item>
+        <item name="android:navigationBarColor">#F7F5FB</item>
+    </style>
+
+    <style name="ThemeOverlay.ByeDPI.Palette.Graphite" parent="">
+        <item name="colorPrimary">#27272A</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#E4E4E7</item>
+        <item name="colorOnPrimaryContainer">#18181B</item>
+        <item name="colorSecondary">#3F3F46</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#E4E4E7</item>
+        <item name="colorControlActivated">#27272A</item>
+        <item name="appBg">#F6F6F7</item>
+        <item name="appCardBg">#FFFFFF</item>
+        <item name="appCardTonalBg">#ECECEE</item>
+        <item name="appCardStroke">#E1E1E6</item>
+        <item name="appSurfaceElevated">#EAEAEF</item>
+        <item name="appIconContainerBg">#E4E4E7</item>
+        <item name="appIconContainerTint">#18181B</item>
+        <item name="appTextPrimary">#18181B</item>
+        <item name="appTextSecondary">#52525B</item>
+        <item name="android:windowBackground">#F6F6F7</item>
+        <item name="android:statusBarColor">#F6F6F7</item>
+        <item name="android:navigationBarColor">#F6F6F7</item>
+    </style>
+
+    <!-- No-op in light mode so AMOLED pure black only activates in dark mode -->
+    <style name="ThemeOverlay.ByeDPI.Amoled" parent="" />
+</resources>

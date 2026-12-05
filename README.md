@@ -69,7 +69,7 @@
 | `ByeByeDPI-Plus-0.1.0-universal.apk` | Универсальный пакет для всех архитектур (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) |
 
 - Минимальная версия Android: **5.0 (API 21)**.
-- Идентификатор пакета: `io.github.romanvht.byedpi.plus` (ставится рядом с оригинальным ByeDPI / ByeByeDPI без конфликтов).
+- Идентификатор пакета: `io.github.fershani.byebyedpi.plus` (ставится рядом с оригинальным ByeDPI / ByeByeDPI без конфликтов).
 - Подлинность официальных сборок можно проверить по файлу `SHA256SUMS.txt` из релиза и отпечатку сертификата подписи (подробнее в [SECURITY.md](SECURITY.md)):
   ```text
   SHA-256: b65847862be6077eb9c83544704448bf971fd67f75d340fb8ca7d53b33b43ed1

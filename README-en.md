@@ -69,7 +69,7 @@ Download an APK from [Releases](https://github.com/FershAni/ByeByeDPI-Plus/relea
 | `ByeByeDPI-Plus-0.1.0-universal.apk` | Universal package for all ABIs (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) |
 
 - Minimum Android version: **5.0 (API 21)**.
-- Application ID: `io.github.romanvht.byedpi.plus` (installs side-by-side with upstream ByeDPI / ByeByeDPI).
+- Application ID: `io.github.fershani.byebyedpi.plus` (installs side-by-side with upstream ByeDPI / ByeByeDPI).
 - Official builds can be verified using `SHA256SUMS.txt` attached to each release and the release signing certificate fingerprint (see [SECURITY.md](SECURITY.md)):
   ```text
   SHA-256: b65847862be6077eb9c83544704448bf971fd67f75d340fb8ca7d53b33b43ed1

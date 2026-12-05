@@ -17,6 +17,7 @@ import android.os.SystemClock
 import android.util.Log
 import android.widget.Toast
 import androidx.core.app.NotificationCompat
+import io.github.romanvht.byedpi.BuildConfig
 import io.github.romanvht.byedpi.R
 import io.github.romanvht.byedpi.activities.MainActivity
 import io.github.romanvht.byedpi.utility.getPreferences
@@ -55,9 +56,9 @@ class TgWsProxyService : Service() {
         private const val NETWORK_GRACE_MS = 15_000L
         private const val NETWORK_DEBOUNCE_MS = 20_000L
 
-        const val ACTION_START = "io.github.romanvht.byedpi.tgws.START"
-        const val ACTION_STOP = "io.github.romanvht.byedpi.tgws.STOP"
-        const val ACTION_RESTART = "io.github.romanvht.byedpi.tgws.RESTART"
+        const val ACTION_START = "${BuildConfig.APPLICATION_ID}.tgws.START"
+        const val ACTION_STOP = "${BuildConfig.APPLICATION_ID}.tgws.STOP"
+        const val ACTION_RESTART = "${BuildConfig.APPLICATION_ID}.tgws.RESTART"
 
         private val mutableState = MutableStateFlow(TgWsUiState())
         val state: StateFlow<TgWsUiState> = mutableState.asStateFlow()

@@ -14,7 +14,7 @@ android {
     ndkVersion = "27.2.12479018"
 
     defaultConfig {
-        applicationId = "io.github.romanvht.byedpi.plus"
+        applicationId = "io.github.fershani.byebyedpi.plus"
         minSdk = 21
         //noinspection OldTargetApi
         targetSdk = 34

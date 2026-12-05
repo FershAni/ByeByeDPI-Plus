@@ -2,7 +2,7 @@
 
 ## Notice of Modifications (GNU GPL v3, Section 5(a))
 
-**ByeByeDPI+** (`io.github.romanvht.byedpi.plus`) is a modified derivative work based on **ByeDPIAndroid** / **ByeByeDPI**, licensed as a whole under the **[GNU General Public License v3.0](LICENSE)** (GPL-3.0).
+**ByeByeDPI+** (`io.github.fershani.byebyedpi.plus`) is a modified derivative work based on **ByeDPIAndroid** / **ByeByeDPI**, licensed as a whole under the **[GNU General Public License v3.0](LICENSE)** (GPL-3.0).
 
 - **Maintainer of this fork:** `FershAni` (`https://github.com/FershAni/ByeByeDPI-Plus`)
 - **Date of modifications:** 2026

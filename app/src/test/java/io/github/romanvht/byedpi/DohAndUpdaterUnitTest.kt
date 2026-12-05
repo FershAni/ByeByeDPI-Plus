@@ -569,7 +569,7 @@ class DohAndUpdaterUnitTest {
 
     @Test
     fun ruAppBypassExcludesBanksAndMarketplacesSafely() {
-        val selfPkg = "io.github.romanvht.byedpi.plus"
+        val selfPkg = "io.github.fershani.byebyedpi.plus"
         val disabledOn = RuAppBypassUtils.computeDisallowedPackages(
             selfPackage = selfPkg,
             appListType = "disable",

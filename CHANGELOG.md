@@ -5,7 +5,7 @@ Format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [0.1.0] — Initial Public Release
 
-Первый публичный релиз форка **ByeByeDPI+** (`io.github.romanvht.byedpi.plus`), основанного на `ByeDPIAndroid` / `ByeByeDPI` с интеграцией локального Telegram WS прокси (`ByeByeDPI-x-tg` / `tg-ws-proxy-android`) и доработками стабильности, движка и интерфейса.
+Первый публичный релиз форка **ByeByeDPI+** (`io.github.fershani.byebyedpi.plus`), основанного на `ByeDPIAndroid` / `ByeByeDPI` с интеграцией локального Telegram WS прокси (`ByeByeDPI-x-tg` / `tg-ws-proxy-android`) и доработками стабильности, движка и интерфейса.
 
 ### Added
 - **Enhanced C Engine (`ciadpi 0.17.3-max`)**

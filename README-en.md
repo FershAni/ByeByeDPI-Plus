@@ -8,7 +8,7 @@
 
 <br/>
 
-**🇬🇧 English** &nbsp;|&nbsp; [🇷🇺 Русский](https://github.com/FershAni/ByeByeDPI-Plus#readme)
+**[ 🇷🇺 Русский ](https://github.com/FershAni/ByeByeDPI-Plus)** &nbsp;|&nbsp; **🇬🇧 English**
 
 <br/>
 

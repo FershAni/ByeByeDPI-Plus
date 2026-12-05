@@ -39,7 +39,7 @@
   - Полное отсечение QUIC на UDP:443 (`-Kq --drop-quic` + `-Ku -V443 --rst`) для быстрого переключения на TCP и авто-фоллбек при 0-байтном `FIN` для совместимости с SNI-прокси.
   - Встроенные бинарные `.bin`-блобы и ручное обновление актуальных списков доменов Flowseal.
 - **Встроенный Telegram Прокси (MTProto WS)**
-  - Локальный MTProto-to-WebSocket мост на `127.0.0.1:1443` (с автоматическим подбором свободного порта при конфликте) на базе ядра `tg-ws-proxy-rs`.
+  - Локальный MTProto-to-WebSocket мост на `127.0.0.1:1443` (с автоматическим подбором свободного порта при конфликте) на базе Rust-ядра `libtgwsproxy` (`tg-ws-proxy-android`).
   - Автовыбор рабочих Cloudflare WebSocket-доменов (порт 80/443), подключение в Telegram в 1 клик (`tg://proxy`), отдельный экран настроек и просмотр живых логов.
   - Встроенный watchdog: автоматическое восстановление при переключении Wi-Fi ↔ 4G/5G и обрывах сокета, адаптивный фоновый опрос для экономии заряда батареи.
 - **Отказоустойчивый DoH и Умный DNS для AI**
@@ -81,7 +81,7 @@
 
 - **Нет телеметрии, аналитики, трекеров и рекламы.** Приложение не собирает и не отправляет персональные данные.
 - **Локальная работа.** `VpnService` используется исключительно для перехвата и локальной обработки пакетов на устройстве через `ciadpi` и `hev-socks5-tunnel`.
-- **Полный исходный код в репозитории.** Включая исходники C-движка (`app/src/main/cpp/byedpi`), туннеля (`app/src/main/jni/hev-socks5-tunnel`) и Rust-библиотеки Telegram-прокси (`third-party/tg-ws-proxy-rs`).
+- **Полный исходный код в репозитории.** Включая исходники C-движка (`app/src/main/cpp/byedpi`), туннеля (`app/src/main/jni/hev-socks5-tunnel`) и Rust-библиотеки Telegram-прокси (`third-party/tg-ws-proxy-android`).
 - Подробности о сетевых обращениях и сообщении об уязвимостях — в [SECURITY.md](SECURITY.md).
 
 ---
@@ -94,7 +94,7 @@
 ./gradlew :app:testDebugUnitTest :app:lintVitalRelease :app:assembleRelease
 ```
 
-Для пересборки нативной Rust-библиотеки `libtgwsproxy.so` из исходного кода в [`third-party/tg-ws-proxy-rs`](third-party/tg-ws-proxy-rs) требуются `Rust` (toolchain 1.70+), Android targets (`aarch64-linux-android`, `armv7-linux-androideabi`) и `cargo-ndk`.
+Для пересборки нативной Rust-библиотеки `libtgwsproxy.so` из исходного кода в [`third-party/tg-ws-proxy-android`](third-party/tg-ws-proxy-android) требуются `Rust` (toolchain 1.70+), Android targets (`aarch64-linux-android`, `armv7-linux-androideabi`) и `cargo-ndk`.
 
 ---
 
@@ -110,7 +110,7 @@
 | **ByeDPIAndroid** | [`dovecoteescapee/ByeDPIAndroid`](https://github.com/dovecoteescapee/ByeDPIAndroid) | GPL-3.0 |
 | **ByeByeDPI** | [`romanvht/ByeByeDPI`](https://github.com/romanvht/ByeByeDPI) | GPL-3.0 |
 | **ByeByeDPI-x-tg** | [`EwenLoy/ByeByeDPI-x-tg`](https://github.com/EwenLoy/ByeByeDPI-x-tg) | GPL-3.0 |
-| **tg-ws-proxy-android / tg-ws-proxy-rs** | [`amurcanov/tg-ws-proxy-android`](https://github.com/amurcanov/tg-ws-proxy-android) | [GPL-3.0](third-party/tg-ws-proxy-rs/LICENSE) |
+| **tg-ws-proxy-android (`libtgwsproxy`)** | [`amurcanov/tg-ws-proxy-android`](https://github.com/amurcanov/tg-ws-proxy-android) | [GPL-3.0](third-party/tg-ws-proxy-android/LICENSE) |
 | **tg-ws-proxy** и списки **zapret-discord-youtube** | [`Flowseal/tg-ws-proxy`](https://github.com/Flowseal/tg-ws-proxy), [`Flowseal/zapret-discord-youtube`](https://github.com/Flowseal/zapret-discord-youtube) | [MIT](third-party/licenses/Flowseal-tg-ws-proxy-MIT.txt) |
 | **byedpi / ciadpi** | [`hufrea/byedpi`](https://github.com/hufrea/byedpi) | [MIT](app/src/main/cpp/byedpi/LICENSE) |
 | **hev-socks5-tunnel** | [`heiher/hev-socks5-tunnel`](https://github.com/heiher/hev-socks5-tunnel) | [MIT](app/src/main/jni/hev-socks5-tunnel/LICENSE) |

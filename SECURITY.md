@@ -57,6 +57,6 @@ Do not install APKs claiming to be **ByeByeDPI+** if their signing certificate d
 - **Optional external connections (only when enabled or triggered by the user):**
   - **Built-in DoH:** Sends DNS queries over HTTPS to the selected provider (`Cloudflare`, `Google`, `Quad9`, `AdGuard`, or user-specified custom DoH URL).
   - **Smart AI Split-DNS:** Routes DNS queries for configured AI domains only to the selected Smart-DNS or user-specified custom DoH/DoT resolver.
-  - **Built-in Telegram Proxy (`tg-ws-proxy-rs`):** When manually enabled, bridges local MTProto connections (`127.0.0.1:1443`) to Telegram data centers via Cloudflare WebSocket / direct TCP.
+  - **Built-in Telegram Proxy (`tg-ws-proxy-android` / `libtgwsproxy`):** When manually enabled, bridges local MTProto connections (`127.0.0.1:1443`) to Telegram data centers via Cloudflare WebSocket / direct TCP.
   - **Flowseal List Updater:** Fetches public domain lists / `.bin` blobs from `raw.githubusercontent.com/Flowseal/zapret-discord-youtube` only when the user taps the update button.
   - **Strategy Picker:** Sends test HTTPS/UDP probes to public test endpoints only while the user runs the Strategy Picker.

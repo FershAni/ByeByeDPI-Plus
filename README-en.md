@@ -39,7 +39,7 @@ It runs a local `ciadpi` engine behind an on-device VPN service (`hev-socks5-tun
   - Complete QUIC UDP:443 blocking (`-Kq --drop-quic` + `-Ku -V443 --rst`) for fast TCP fallback and 0-byte `FIN` failover for SNI-proxy compatibility.
   - Built-in `.bin` payload blobs and on-demand Flowseal domain list updates.
 - **Built-in Telegram Proxy (MTProto WS)**
-  - Local MTProto-to-WebSocket bridge on `127.0.0.1:1443` (with automatic free-port fallback) powered by `tg-ws-proxy-rs`.
+  - Local MTProto-to-WebSocket bridge on `127.0.0.1:1443` (with automatic free-port fallback) powered by the `libtgwsproxy` Rust engine (`tg-ws-proxy-android`).
   - Automatic Cloudflare WebSocket domain routing (port 80/443), 1-tap connect in Telegram (`tg://proxy`), dedicated settings, and live logs viewer.
   - Built-in watchdog for automatic recovery across Wi-Fi ↔ 4G/5G handoffs and stalled sockets, with adaptive background polling for low battery usage.
 - **Resilient DoH & Smart AI Split-DNS**
@@ -81,7 +81,7 @@ Download an APK from [Releases](https://github.com/FershAni/ByeByeDPI-Plus/relea
 
 - **Zero telemetry, analytics, tracking, or ads.** The app does not collect or transmit personal data.
 - **Local-only processing.** Android `VpnService` is used solely to route packets locally through on-device `ciadpi` and `hev-socks5-tunnel`.
-- **Full corresponding source included.** Includes the C engine (`app/src/main/cpp/byedpi`), TUN tunnel (`app/src/main/jni/hev-socks5-tunnel`), and Rust Telegram proxy library (`third-party/tg-ws-proxy-rs`).
+- **Full corresponding source included.** Includes the C engine (`app/src/main/cpp/byedpi`), TUN tunnel (`app/src/main/jni/hev-socks5-tunnel`), and Rust Telegram proxy library (`third-party/tg-ws-proxy-android`).
 - See [SECURITY.md](SECURITY.md) for network disclosure details and vulnerability reporting.
 
 ---
@@ -94,7 +94,7 @@ Requirements: **JDK 21**, **Android SDK (API 36)**, **NDK `27.2.12479018`**, **C
 ./gradlew :app:testDebugUnitTest :app:lintVitalRelease :app:assembleRelease
 ```
 
-To rebuild the native Rust library `libtgwsproxy.so` from source in [`third-party/tg-ws-proxy-rs`](third-party/tg-ws-proxy-rs), you additionally need `Rust` (1.70+), Android targets (`aarch64-linux-android`, `armv7-linux-androideabi`), and `cargo-ndk`.
+To rebuild the native Rust library `libtgwsproxy.so` from source in [`third-party/tg-ws-proxy-android`](third-party/tg-ws-proxy-android), you additionally need `Rust` (1.70+), Android targets (`aarch64-linux-android`, `armv7-linux-androideabi`), and `cargo-ndk`.
 
 ---
 
@@ -110,7 +110,7 @@ See **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)** for the full attributio
 | **ByeDPIAndroid** | [`dovecoteescapee/ByeDPIAndroid`](https://github.com/dovecoteescapee/ByeDPIAndroid) | GPL-3.0 |
 | **ByeByeDPI** | [`romanvht/ByeByeDPI`](https://github.com/romanvht/ByeByeDPI) | GPL-3.0 |
 | **ByeByeDPI-x-tg** | [`EwenLoy/ByeByeDPI-x-tg`](https://github.com/EwenLoy/ByeByeDPI-x-tg) | GPL-3.0 |
-| **tg-ws-proxy-android / tg-ws-proxy-rs** | [`amurcanov/tg-ws-proxy-android`](https://github.com/amurcanov/tg-ws-proxy-android) | [GPL-3.0](third-party/tg-ws-proxy-rs/LICENSE) |
+| **tg-ws-proxy-android (`libtgwsproxy`)** | [`amurcanov/tg-ws-proxy-android`](https://github.com/amurcanov/tg-ws-proxy-android) | [GPL-3.0](third-party/tg-ws-proxy-android/LICENSE) |
 | **tg-ws-proxy** & **zapret-discord-youtube** lists | [`Flowseal/tg-ws-proxy`](https://github.com/Flowseal/tg-ws-proxy), [`Flowseal/zapret-discord-youtube`](https://github.com/Flowseal/zapret-discord-youtube) | [MIT](third-party/licenses/Flowseal-tg-ws-proxy-MIT.txt) |
 | **byedpi / ciadpi** | [`hufrea/byedpi`](https://github.com/hufrea/byedpi) | [MIT](app/src/main/cpp/byedpi/LICENSE) |
 | **hev-socks5-tunnel** | [`heiher/hev-socks5-tunnel`](https://github.com/heiher/hev-socks5-tunnel) | [MIT](app/src/main/jni/hev-socks5-tunnel/LICENSE) |

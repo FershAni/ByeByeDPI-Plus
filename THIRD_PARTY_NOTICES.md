@@ -30,9 +30,9 @@ Prebuilt Android shared libraries for the Rust Telegram proxy (`app/src/main/tgl
 | **ByeByeDPI-x-tg** | https://github.com/EwenLoy/ByeByeDPI-x-tg | `EwenLoy` and contributors | GNU GPL v3.0 | [`LICENSE`](LICENSE) |
 | **tg-ws-proxy-android (`libtgwsproxy`)** | https://github.com/amurcanov/tg-ws-proxy-android | `amurcanov` and contributors | GNU GPL v3.0 | [`third-party/tg-ws-proxy-android/LICENSE`](third-party/tg-ws-proxy-android/LICENSE) |
 | **tg-ws-proxy** | https://github.com/Flowseal/tg-ws-proxy | Copyright (c) 2026 `Flowseal` | MIT License | [`third-party/licenses/Flowseal-tg-ws-proxy-MIT.txt`](third-party/licenses/Flowseal-tg-ws-proxy-MIT.txt) |
-| **zapret-discord-youtube** *(optional on-demand domain lists / blobs)* | https://github.com/Flowseal/zapret-discord-youtube | `Flowseal` and contributors | MIT License | Upstream repository |
-| **byedpi (`ciadpi`)** | https://github.com/hufrea/byedpi | Copyright (c) 2024 `hufrea` | MIT License | [`app/src/main/cpp/byedpi/LICENSE`](app/src/main/cpp/byedpi/LICENSE) |
-| **hev-socks5-tunnel** & **hev-task-system** | https://github.com/heiher/hev-socks5-tunnel | Copyright (c) 2022 `hev` | MIT License | [`app/src/main/jni/hev-socks5-tunnel/LICENSE`](app/src/main/jni/hev-socks5-tunnel/LICENSE) |
+| **zapret-discord-youtube** & **zapret** *(domain lists & `.bin` payload blobs; WinDivert is not used)* | https://github.com/Flowseal/zapret-discord-youtube, https://github.com/bol-van/zapret | Copyright (c) 2016-2026 `bol-van`; Copyright (c) 2024-2026 `Flowseal` | MIT License | [`third-party/licenses/zapret-discord-youtube-MIT.txt`](third-party/licenses/zapret-discord-youtube-MIT.txt) |
+| **byedpi (`ciadpi`)** *(includes `kavl.h`)* | https://github.com/hufrea/byedpi | Copyright (c) 2024 `hufrea`; `kavl.h` Copyright (c) 2018 `Attractive Chaos` | MIT License | [`app/src/main/cpp/byedpi/LICENSE`](app/src/main/cpp/byedpi/LICENSE) |
+| **hev-socks5-tunnel**, **hev-task-system** & **hev-yaml** | https://github.com/heiher/hev-socks5-tunnel | Copyright (c) 2022 `hev` | MIT License | [`app/src/main/jni/hev-socks5-tunnel/LICENSE`](app/src/main/jni/hev-socks5-tunnel/LICENSE) |
 | **lwIP** | https://savannah.nongnu.org/projects/lwip/ | Copyright (c) 2001, 2002 Swedish Institute of Computer Science | BSD-3-Clause | [`app/src/main/jni/hev-socks5-tunnel/third-part/lwip/LICENSE`](app/src/main/jni/hev-socks5-tunnel/third-part/lwip/LICENSE) |
 
 ---

@@ -111,7 +111,8 @@
 | **ByeByeDPI** | [`romanvht/ByeByeDPI`](https://github.com/romanvht/ByeByeDPI) | GPL-3.0 |
 | **ByeByeDPI-x-tg** | [`EwenLoy/ByeByeDPI-x-tg`](https://github.com/EwenLoy/ByeByeDPI-x-tg) | GPL-3.0 |
 | **tg-ws-proxy-android (`libtgwsproxy`)** | [`amurcanov/tg-ws-proxy-android`](https://github.com/amurcanov/tg-ws-proxy-android) | [GPL-3.0](third-party/tg-ws-proxy-android/LICENSE) |
-| **tg-ws-proxy** и списки **zapret-discord-youtube** | [`Flowseal/tg-ws-proxy`](https://github.com/Flowseal/tg-ws-proxy), [`Flowseal/zapret-discord-youtube`](https://github.com/Flowseal/zapret-discord-youtube) | [MIT](third-party/licenses/Flowseal-tg-ws-proxy-MIT.txt) |
+| **tg-ws-proxy** | [`Flowseal/tg-ws-proxy`](https://github.com/Flowseal/tg-ws-proxy) | [MIT](third-party/licenses/Flowseal-tg-ws-proxy-MIT.txt) |
+| **zapret-discord-youtube** и **zapret** *(списки и `.bin`)* | [`Flowseal/zapret-discord-youtube`](https://github.com/Flowseal/zapret-discord-youtube), [`bol-van/zapret`](https://github.com/bol-van/zapret) | [MIT](third-party/licenses/zapret-discord-youtube-MIT.txt) |
 | **byedpi / ciadpi** | [`hufrea/byedpi`](https://github.com/hufrea/byedpi) | [MIT](app/src/main/cpp/byedpi/LICENSE) |
 | **hev-socks5-tunnel** | [`heiher/hev-socks5-tunnel`](https://github.com/heiher/hev-socks5-tunnel) | [MIT](app/src/main/jni/hev-socks5-tunnel/LICENSE) |
 | **lwIP** | [Swedish Institute of Computer Science](https://savannah.nongnu.org/projects/lwip/) | [BSD-3-Clause](app/src/main/jni/hev-socks5-tunnel/third-part/lwip/LICENSE) |

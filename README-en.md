@@ -1,13 +1,26 @@
+<div align="center">
+
+<img src=".github/images/byebyedpi-plus-icon.png" alt="ByeByeDPI+" width="144" />
+
 # ByeByeDPI+
 
-**English** | [Русский](README.md)
+**Independent open-source fork of ByeDPIAndroid for local, rootless DPI bypass on Android — with built-in Telegram WS proxy, resilient DoH, and Material 3 customization**
 
-[![Version](https://img.shields.io/badge/release-v0.1.0-4f46e5?style=flat-square)](https://github.com/FershAni/ByeByeDPI-Plus/releases)
-[![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](LICENSE)
-[![Android](https://img.shields.io/badge/Android-5.0%2B%20(API%2021)-3ddc84?style=flat-square&logo=android&logoColor=white)](https://github.com/FershAni/ByeByeDPI-Plus/releases)
+<br/>
+
+**🇬🇧 English** &nbsp;|&nbsp; [🇷🇺 Русский](https://github.com/FershAni/ByeByeDPI-Plus#readme)
+
+<br/>
+
+[![Release](https://img.shields.io/badge/release-v0.1.0-0F7E68?style=flat-square)](https://github.com/FershAni/ByeByeDPI-Plus/releases)
+[![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-0C4C6A?style=flat-square)](LICENSE)
+[![Android](https://img.shields.io/badge/Android-5.0%2B%20(API%2021)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/FershAni/ByeByeDPI-Plus/releases)
 [![Telegram](https://img.shields.io/badge/Telegram-%40byebyedpi__plus-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/byebyedpi_plus)
+[![CloudTips](https://img.shields.io/badge/Support-CloudTips-10B981?style=flat-square)](https://pay.cloudtips.ru/p/dbcd455b)
 
-**ByeByeDPI+** is an independent open-source fork of ByeDPIAndroid for local, rootless DPI bypass on Android.
+</div>
+
+---
 
 It runs a local `ciadpi` engine behind an on-device VPN service (`hev-socks5-tunnel`). Regular internet traffic stays direct without passing through third-party VPN servers or losing bandwidth.
 
@@ -83,7 +96,7 @@ To rebuild the native Rust library `libtgwsproxy.so` from source in [`third-part
 
 ---
 
-## License & Upstream Attribution
+## Licenses & Upstream Sources
 
 This project is licensed under the **[GNU General Public License v3.0](LICENSE)** (GPL-3.0).  
 In accordance with GNU GPL v3 Section 5(a), notice is hereby given that this repository is a modified fork of `ByeDPIAndroid` / `ByeByeDPI`, modified and extended by `FershAni` in 2026.
@@ -100,6 +113,18 @@ See **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)** for the full attributio
 | **byedpi / ciadpi** | [`hufrea/byedpi`](https://github.com/hufrea/byedpi) | [MIT](app/src/main/cpp/byedpi/LICENSE) |
 | **hev-socks5-tunnel** | [`heiher/hev-socks5-tunnel`](https://github.com/heiher/hev-socks5-tunnel) | [MIT](app/src/main/jni/hev-socks5-tunnel/LICENSE) |
 | **lwIP** | [Swedish Institute of Computer Science](https://savannah.nongnu.org/projects/lwip/) | [BSD-3-Clause](app/src/main/jni/hev-socks5-tunnel/third-part/lwip/LICENSE) |
+
+---
+
+## Acknowledgments
+
+Special thanks to the developers and community projects whose open-source work and ideas made **ByeByeDPI+** possible:
+
+- **[`dovecoteescapee`](https://github.com/dovecoteescapee)** & **[`romanvht`](https://github.com/romanvht)** — authors of `ByeDPIAndroid` and `ByeByeDPI`, the Android foundation of this fork.
+- **[`hufrea`](https://github.com/hufrea)** & **[`heiher`](https://github.com/heiher)** — authors of `byedpi` (`ciadpi`) and `hev-socks5-tunnel`.
+- **[`EwenLoy`](https://github.com/EwenLoy)**, **[`Flowseal`](https://github.com/Flowseal)**, and **[`amurcanov`](https://github.com/amurcanov)** — for the local MTProto WS Telegram proxy ecosystem and up-to-date bypass lists.
+- **[`R1Xern` (`joycecurcirt539-dot`)](https://github.com/joycecurcirt539-dot)** — author of **[Mirrly-TG-Proxy](https://github.com/joycecurcirt539-dot/Mirrly-TG-Proxy)**, for inspiration and ideas on native Telegram WS proxying and project presentation.
+- **The [@byebyedpi_plus](https://t.me/byebyedpi_plus) community** — for testing, feedback, and bug reports.
 
 ---
 

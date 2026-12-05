@@ -15,7 +15,8 @@
 [![Release](https://img.shields.io/badge/release-v0.1.0-0F7E68?style=flat-square)](https://github.com/FershAni/ByeByeDPI-Plus/releases)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-0C4C6A?style=flat-square)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-5.0%2B%20(API%2021)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/FershAni/ByeByeDPI-Plus/releases)
-[![Telegram](https://img.shields.io/badge/Telegram-%40byebyedpi__plus-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/byebyedpi_plus)
+[![Telegram Channel](https://img.shields.io/badge/Канал-%40byebyedpi__plus__news-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/byebyedpi_plus_news)
+[![Telegram Group](https://img.shields.io/badge/Группа-%40byebyedpi__plus-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/byebyedpi_plus)
 [![CloudTips](https://img.shields.io/badge/Поддержать-CloudTips-10B981?style=flat-square)](https://pay.cloudtips.ru/p/dbcd455b)
 
 </div>
@@ -24,7 +25,8 @@
 
 Приложение запускает локальный движок `ciadpi` и локальный VPN-туннель (`hev-socks5-tunnel`) прямо на устройстве. Обычный интернет-трафик не перенаправляется через сторонние VPN-серверы и не теряет скорость канала.
 
-> 💬 **Сообщество, обсуждение стратегий и анонсы:** [t.me/byebyedpi_plus](https://t.me/byebyedpi_plus)  
+> 📣 **Канал новостей и релизов:** [t.me/byebyedpi_plus_news](https://t.me/byebyedpi_plus_news)  
+> 💬 **Группа сообщества и стратегий:** [t.me/byebyedpi_plus](https://t.me/byebyedpi_plus)  
 > ☕ **Поддержать разработку (добровольно):** [CloudTips](https://pay.cloudtips.ru/p/dbcd455b)
 
 ---
@@ -58,7 +60,7 @@
 
 ## Установка и проверка подлинности
 
-Скачайте APK из раздела [Releases](https://github.com/FershAni/ByeByeDPI-Plus/releases) или из [Telegram-группы](https://t.me/byebyedpi_plus):
+Скачайте APK из раздела [Releases](https://github.com/FershAni/ByeByeDPI-Plus/releases), из [Telegram-канала](https://t.me/byebyedpi_plus_news) или из [группы сообщества](https://t.me/byebyedpi_plus):
 
 | Файл | Для каких устройств |
 | --- | --- |

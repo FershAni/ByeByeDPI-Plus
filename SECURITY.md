@@ -24,7 +24,7 @@ Please include:
 
 ## Verifying Official APK Releases
 
-All official **ByeByeDPI+** releases published on [GitHub Releases](https://github.com/FershAni/ByeByeDPI-Plus/releases) and [t.me/byebyedpi_plus](https://t.me/byebyedpi_plus) are signed with the same dedicated release signing key:
+All official **ByeByeDPI+** releases published on [GitHub Releases](https://github.com/FershAni/ByeByeDPI-Plus/releases), [t.me/byebyedpi_plus_news](https://t.me/byebyedpi_plus_news), and [t.me/byebyedpi_plus](https://t.me/byebyedpi_plus) are signed with the same dedicated release signing key:
 
 ```text
 Signer #1 certificate SHA-256 digest:

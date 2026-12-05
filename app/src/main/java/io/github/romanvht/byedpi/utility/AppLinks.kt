@@ -5,7 +5,10 @@ package io.github.romanvht.byedpi.utility
  * Any blank URL automatically hides its entry in Settings -> About.
  */
 object AppLinks {
-    /** Telegram group or channel URL (e.g. "https://t.me/..."). */
+    /** Official Telegram news & releases channel URL. */
+    const val TELEGRAM_CHANNEL_URL: String = "https://t.me/byebyedpi_plus_news"
+
+    /** Official Telegram community discussion group URL. */
     const val TELEGRAM_URL: String = "https://t.me/byebyedpi_plus"
 
     /** CloudTips support URL (e.g. "https://pay.cloudtips.ru/p/..."). */

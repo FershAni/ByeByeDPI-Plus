@@ -15,7 +15,8 @@
 [![Release](https://img.shields.io/badge/release-v0.1.0-0F7E68?style=flat-square)](https://github.com/FershAni/ByeByeDPI-Plus/releases)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-0C4C6A?style=flat-square)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-5.0%2B%20(API%2021)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/FershAni/ByeByeDPI-Plus/releases)
-[![Telegram](https://img.shields.io/badge/Telegram-%40byebyedpi__plus-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/byebyedpi_plus)
+[![Telegram Channel](https://img.shields.io/badge/Channel-%40byebyedpi__plus__news-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/byebyedpi_plus_news)
+[![Telegram Group](https://img.shields.io/badge/Group-%40byebyedpi__plus-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/byebyedpi_plus)
 [![CloudTips](https://img.shields.io/badge/Support-CloudTips-10B981?style=flat-square)](https://pay.cloudtips.ru/p/dbcd455b)
 
 </div>
@@ -24,7 +25,8 @@
 
 It runs a local `ciadpi` engine behind an on-device VPN service (`hev-socks5-tunnel`). Regular internet traffic stays direct without passing through third-party VPN servers or losing bandwidth.
 
-> 💬 **Telegram Community & Releases:** [t.me/byebyedpi_plus](https://t.me/byebyedpi_plus)  
+> 📣 **Telegram News & Releases Channel:** [t.me/byebyedpi_plus_news](https://t.me/byebyedpi_plus_news)  
+> 💬 **Telegram Community & Strategies Group:** [t.me/byebyedpi_plus](https://t.me/byebyedpi_plus)  
 > ☕ **Support development (optional):** [CloudTips](https://pay.cloudtips.ru/p/dbcd455b)
 
 ---
@@ -58,7 +60,7 @@ It runs a local `ciadpi` engine behind an on-device VPN service (`hev-socks5-tun
 
 ## Installation & Verification
 
-Download an APK from [Releases](https://github.com/FershAni/ByeByeDPI-Plus/releases) or [t.me/byebyedpi_plus](https://t.me/byebyedpi_plus):
+Download an APK from [Releases](https://github.com/FershAni/ByeByeDPI-Plus/releases), [t.me/byebyedpi_plus_news](https://t.me/byebyedpi_plus_news), or [t.me/byebyedpi_plus](https://t.me/byebyedpi_plus):
 
 | File | Target Devices |
 | --- | --- |

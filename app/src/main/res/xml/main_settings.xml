@@ -261,6 +261,13 @@
             app:isPreferenceVisible="false" />
 
         <Preference
+            android:key="telegram_channel"
+            android:icon="@drawable/ic_telegram"
+            android:title="@string/telegram_channel_link"
+            android:summary="@string/telegram_channel_summary"
+            app:isPreferenceVisible="false" />
+
+        <Preference
             android:key="telegram_group"
             android:icon="@drawable/ic_telegram"
             android:title="@string/telegram_link"

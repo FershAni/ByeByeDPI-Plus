@@ -352,7 +352,9 @@
     <string name="cmd_mode_summary">Advanced presets and engine flags</string>
     <string name="cmd_editor_summary">Presets, history &amp; command line</string>
     <string name="ui_editor_summary">Visual DPI parameter configuration</string>
-    <string name="telegram_link_summary">News, updates and discussion</string>
+    <string name="telegram_channel_link">Telegram channel</string>
+    <string name="telegram_channel_summary">News, announcements and APK releases</string>
+    <string name="telegram_link_summary">Discussion, strategies and support</string>
     <string name="donate_cloudtips_summary">Support development via CloudTips</string>
     <string name="open_source_licenses">Open-source licenses</string>
     <string name="open_source_licenses_summary">GNU GPL v3 · MIT (byedpi, hev-socks5-tunnel, tg-ws-proxy)</string>

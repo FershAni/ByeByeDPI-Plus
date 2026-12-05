@@ -186,6 +186,16 @@ class MainSettingsFragment : PreferenceFragmentCompat() {
             true
         }
 
+        val telegramChannelPref = findPreferenceNotNull<Preference>("telegram_channel")
+        val telegramChannelUrl = AppLinks.TELEGRAM_CHANNEL_URL.trim()
+        telegramChannelPref.isVisible = telegramChannelUrl.isNotEmpty()
+        telegramChannelPref.setOnPreferenceClickListener {
+            if (telegramChannelUrl.isNotEmpty()) {
+                openUrl(telegramChannelUrl)
+            }
+            true
+        }
+
         val telegramPref = findPreferenceNotNull<Preference>("telegram_group")
         val telegramUrl = AppLinks.TELEGRAM_URL.trim()
         telegramPref.isVisible = telegramUrl.isNotEmpty()

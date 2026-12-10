@@ -27,7 +27,7 @@
 
 > 📣 **Канал новостей и релизов:** [t.me/byebyedpi_plus_news](https://t.me/byebyedpi_plus_news)  
 > 💬 **Группа сообщества и стратегий:** [t.me/byebyedpi_plus](https://t.me/byebyedpi_plus)  
-> ☕ **Поддержать разработку (добровольно):** [CloudTips](https://pay.cloudtips.ru/p/dbcd455b)
+> ☕ **Сказать спасибо (добровольно):** [CloudTips](https://pay.cloudtips.ru/p/dbcd455b)
 
 ---
 
